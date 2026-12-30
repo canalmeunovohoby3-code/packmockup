@@ -42,6 +42,10 @@
           pending[i].classList.remove('reveal-pending', 'is-revealed');
           pending[i].style.transitionDelay = '';
         }
+        var headings = document.querySelectorAll('.words-pending');
+        for (var k = 0; k < headings.length; k++) {
+          headings[k].classList.remove('words-pending', 'words-in');
+        }
         var counted = document.querySelectorAll('[data-count-final]');
         for (var j = 0; j < counted.length; j++) {
           counted[j].textContent = counted[j].getAttribute('data-count-final');
@@ -50,7 +54,7 @@
       }, 2600);
     })();
   </script>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=6">
 
   <!--
     META PIXEL
@@ -67,7 +71,7 @@
       fbq('track', 'PageView');
     })();
   </script>
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=6" defer></script>
 
   <script type="application/ld+json">
   {
@@ -108,6 +112,10 @@
         <div class="hero__copy">
           <p class="hero__tag">PACK DE MOCKUPS PREMIUM • ARQUIVOS PSD</p>
           <h1 id="hero-title"><span class="nowrap">Sua arte é boa.</span> <span class="accent">Agora faça o cliente enxergar isso.</span></h1>
+          <p class="hero__type">
+            <span class="sr-only">Apresente suas logos, camisetas, canecas, bonés e embalagens.</span>
+            <span aria-hidden="true">Apresente suas&nbsp;</span><span class="typewriter-box" aria-hidden="true"><span class="typewriter-ghost">EMBALAGENS</span><span class="typewriter-word" id="typewriterWord">LOGOS</span></span>
+          </p>
           <p class="hero__sub"><strong>181 mockups em PSD (176 + 5 bônus)</strong> para apresentar logos, cartões, camisetas, embalagens e muito mais como se já estivessem prontos. Abra, coloque sua arte e envie.</p>
 
           <div class="hero__cta">
@@ -129,6 +137,11 @@
                  width="1634" height="1089"
                  alt="Kit corporativo azul com boné, camiseta, caneca, caderno e bloco personalizados com logomarca"
                  fetchpriority="high" decoding="async">
+          </div>
+          <div class="hero__floats" aria-hidden="true">
+            <img class="hero__float hero__float--1" src="assets/img/photos/mq/bone-1.webp" alt="" width="480" height="320" loading="eager" fetchpriority="low" decoding="async">
+            <img class="hero__float hero__float--2" src="assets/img/photos/mq/camisa-1.webp" alt="" width="480" height="300" loading="eager" fetchpriority="low" decoding="async">
+            <img class="hero__float hero__float--3" src="assets/img/photos/mq/garrafa-1.webp" alt="" width="480" height="320" loading="eager" fetchpriority="low" decoding="async">
           </div>
         </div>
       </div>
@@ -304,6 +317,16 @@
           </span>
         </div>
 
+        <div class="video-block">
+          <p class="video-block__label">Veja o pack por dentro</p>
+          <div class="video-frame">
+            <video controls playsinline preload="none" poster="assets/img/video-poster.jpg" width="1280" height="660" aria-label="Vídeo mostrando os mockups do pack de perto">
+              <source src="assets/video/video-de-vendas.mp4" type="video/mp4">
+              Seu navegador não reproduz vídeos. <a href="assets/video/video-de-vendas.mp4">Baixe o vídeo</a>.
+            </video>
+          </div>
+        </div>
+
         <div class="cat-grid">
           <article class="cat-card">
             <div class="cat-card__media">
@@ -457,50 +480,66 @@
         <div class="gallery" id="gallery">
 
           <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-3-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde aplicada em parede de azulejos escuros">
-                      <img src="assets/img/photos/foto-3-t.webp" alt="Logomarca branca e verde aplicada em parede de azulejos escuros" width="640" height="492" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
-
-          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-7-f.webp" data-caption="Logomarcas" data-alt="Logomarca dourada em letra 3D na parede com sombra">
-                      <img src="assets/img/photos/foto-7-t.webp" alt="Logomarca dourada em letra 3D na parede com sombra" width="640" height="432" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
-
-          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-9-f.webp" data-caption="Logomarcas" data-alt="Logomarca dourada em letra 3D sobre parede de madeira">
-                      <img src="assets/img/photos/foto-9-t.webp" alt="Logomarca dourada em letra 3D sobre parede de madeira" width="640" height="431" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
-
-          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-1-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde sobre vidro de escritório">
-                      <img src="assets/img/photos/foto-1-t.webp" alt="Logomarca branca e verde sobre vidro de escritório" width="640" height="480" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
-
-          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-5-f.webp" data-caption="Logomarcas" data-alt="Logomarca em relevo branco e verde sobre parede de concreto">
-                      <img src="assets/img/photos/foto-5-t.webp" alt="Logomarca em relevo branco e verde sobre parede de concreto" width="640" height="480" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
+            <img src="assets/img/photos/foto-3-t.webp" alt="Logomarca branca e verde aplicada em parede de azulejos escuros" width="640" height="492" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
 
           <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-2-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde aplicada em parede de escritório">
-                      <img src="assets/img/photos/foto-2-t.webp" alt="Logomarca branca e verde aplicada em parede de escritório" width="640" height="427" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
+            <img src="assets/img/photos/foto-2-t.webp" alt="Logomarca branca e verde aplicada em parede de escritório" width="640" height="427" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-9-f.webp" data-caption="Logomarcas" data-alt="Logomarca dourada em letra 3D sobre parede de madeira">
+            <img src="assets/img/photos/foto-9-t.webp" alt="Logomarca dourada em letra 3D sobre parede de madeira" width="640" height="431" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
 
           <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-10-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde em relevo sobre papel texturizado">
-                      <img src="assets/img/photos/foto-10-t.webp" alt="Logomarca branca e verde em relevo sobre papel texturizado" width="640" height="409" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
+            <img src="assets/img/photos/foto-10-t.webp" alt="Logomarca branca e verde em relevo sobre papel texturizado" width="640" height="409" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-8-f.webp" data-caption="Logomarcas" data-alt="Logomarca prateada em relevo sobre fundo escuro texturizado">
+            <img src="assets/img/photos/foto-8-t.webp" alt="Logomarca prateada em relevo sobre fundo escuro texturizado" width="640" height="432" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-9b-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde em relevo 3D sobre fundo laranja">
+            <img src="assets/img/photos/foto-9b-t.webp" alt="Logomarca branca e verde em relevo 3D sobre fundo laranja" width="640" height="462" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-1-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde sobre vidro de escritório">
+            <img src="assets/img/photos/foto-1-t.webp" alt="Logomarca branca e verde sobre vidro de escritório" width="640" height="480" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
 
           <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-4-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde em cartão com sombra de luz">
-                      <img src="assets/img/photos/foto-4-t.webp" alt="Logomarca branca e verde em cartão com sombra de luz" width="640" height="427" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
+            <img src="assets/img/photos/foto-4-t.webp" alt="Logomarca branca e verde em cartão com sombra de luz" width="640" height="427" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-7-f.webp" data-caption="Logomarcas" data-alt="Logomarca dourada em letra 3D na parede com sombra">
+            <img src="assets/img/photos/foto-7-t.webp" alt="Logomarca dourada em letra 3D na parede com sombra" width="640" height="432" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-5-f.webp" data-caption="Logomarcas" data-alt="Logomarca em relevo branco e verde sobre parede de concreto">
+            <img src="assets/img/photos/foto-5-t.webp" alt="Logomarca em relevo branco e verde sobre parede de concreto" width="640" height="480" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+
+          <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-10b-f.webp" data-caption="Logomarcas" data-alt="Logomarca preta aplicada em parede de concreto iluminada por arandela">
+            <img src="assets/img/photos/foto-10b-t.webp" alt="Logomarca preta aplicada em parede de concreto iluminada por arandela" width="640" height="492" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
 
           <button class="gallery__item" type="button" aria-label="Ampliar: logomarcas" data-full="assets/img/photos/foto-6-f.webp" data-caption="Logomarcas" data-alt="Logomarca branca e verde em relevo 3D sobre parede cinza">
-                      <img src="assets/img/photos/foto-6-t.webp" alt="Logomarca branca e verde em relevo 3D sobre parede cinza" width="640" height="427" loading="lazy" decoding="async">
-                      <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
-                    </button>
+            <img src="assets/img/photos/foto-6-t.webp" alt="Logomarca branca e verde em relevo 3D sobre parede cinza" width="640" height="427" loading="lazy" decoding="async">
+            <span class="gallery__tag" aria-hidden="true">Logomarcas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
 
+        </div>
         </div>
 
         <!-- Bloco de atualizações (logo depois da galeria) -->
